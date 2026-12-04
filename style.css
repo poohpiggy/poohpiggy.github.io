@@ -175,6 +175,7 @@ img { display: block; max-width: 100%; }
 .feature-button { color: #271b3a; background: #e1d1ff; }
 .feature-secondary { color: #f3ebff; border-color: #987ebc; }
 .featured .links a { color: #e0ccff; }
+.featured + .featured { margin-top: 1.25rem; }
 .runtime {
   display: grid;
   align-content: center;
